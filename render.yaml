@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: persib-content-studio-mcp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: MCP_API_KEY
+        sync: false
