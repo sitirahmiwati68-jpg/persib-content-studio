@@ -238,7 +238,14 @@ Jangan mengarang jadwal pertandingan atau berita terbaru.`
   return server;
 }
 
-const mcpHandler = createMcpHandler(makeServer);
+const mcpHandler = createMcpHandler(makeServer, {
+  onerror(error) {
+    console.error(
+      "MCP handler error:",
+      error.stack || error.message
+    );
+  }
+});
 
 export default {
   async fetch(request, env, ctx) {
