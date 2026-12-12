@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "persib-content-studio",
+  "name": "sparkling-scene-693cpersib-content-studio",
   "main": "src/index.js",
   "compatibility_date": "2026-12-12",
   "compatibility_flags": [
